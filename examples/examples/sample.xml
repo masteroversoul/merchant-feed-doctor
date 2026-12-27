@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>
-<title>Sample catalog</title><link>https://example.com</link><description>Demo</description>
-<item><g:id>TEST-1</g:id><g:title>Sample mug</g:title><g:description>Green cup</g:description><g:link>https://example.com/mug</g:link><g:image_link>https://example.com/mug.jpg</g:image_link><g:availability>in_stock</g:availability><g:price>19.99 USD</g:price><g:brand>Example</g:brand><g:gtin>036000291452</g:gtin><g:shipping><g:country>US</g:country><g:price>5.00 USD</g:price></g:shipping></item>
-<item><g:id>TEST-2</g:id><g:title>Sample tee</g:title><g:description>Blue tee</g:description><g:link>https://example.com/tee</g:link><g:availability>in_stock</g:availability><g:price>12.00 USD</g:price></item>
-</channel></rss>
