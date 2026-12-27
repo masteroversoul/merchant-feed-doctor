@@ -1,0 +1,5 @@
+id,title,description,link,image_link,availability,price,brand,gtin,shipping_weight
+MUG-01,Forest ceramic mug,Hand-finished green mug,https://example.com/mug,https://example.com/mug.jpg,in_stock,19.99 USD,Example Workshop,036000291452,0.4 kg
+TEE-01,Forest tee,Cotton shirt,https://example.com/tee,,available,25.00 USD,Example Workshop,,200 grams
+TEE-01,Forest tee blue,Cotton shirt,example.com/blue,https://example.com/blue.jpg,in_stock,USD 25,Example Workshop,123456789012,0.2 kg
+ART-01,Forest wall art,Printed landscape,https://example.com/art,https://example.com/art.jpg,out_of_stock,35.00 USD,,,1 lb
