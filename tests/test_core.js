@@ -1,0 +1,27 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
+const js=html.split('<script>')[1].split('</script>')[0].split('const $=id=>')[0];
+vm.runInNewContext(js+`
+const results=auditRows(parseFeed(sample,'demo.csv'));
+assert.equal(results.total,4);
+assert.equal(results.errors,2);
+assert.equal(results.warnings,1);
+assert.equal(results.passed,2);
+assert.ok(results.findings.some(x=>x.message.includes('Duplicate ID')));
+assert.ok(toCSV(results.findings).includes('Duplicate ID'));
+assert.equal(validGTIN('036000291452'),true);
+assert.equal(validGTIN('123456789012'),true);
+assert.equal(validGTIN('123456789013'),false);
+assert.equal(parseDelimited('id,title\\n1,"a,b"',',')[0].title,'a,b');
+assert.equal(parseFeed('id\\ttitle\\n1\\tExample','demo.tsv')[0].title,'Example');
+assert.throws(()=>parseFeed('id,title\\n1,"unfinished','bad.csv'),/Unclosed/);
+assert.throws(()=>parseFeed('id,id\\n1,2','bad.csv'),/duplicate/);
+assert.throws(()=>parseFeed('id,title\\n1','bad.csv'),/Column count mismatch/);
+assert.ok(csvEscape('=2+2').startsWith('"\\''));
+assert.ok(csvEscape('   @SUM(A1)').startsWith('"\\''));
+assert.equal(auditRows([{id:'A'}]).errors,1);
+assert.throws(()=>parseFeed('<!DOCTYPE rss><rss/>','bad.xml'),/DTD/);
+assert.ok(auditRows(parseFeed(sample),{currency:'EUR'}).findings.some(x=>x.message.includes('Currency differs')));
+assert.ok(auditRows(parseFeed(sample),{shipping:'feed'}).findings.some(x=>x.field==='shipping'));
+`,{assert,URL});
+console.log('PASS: 20 core assertions: sample, delimited input, malformed input, checksum, findings CSV, spreadsheet safety, shipping, currency, XML declaration rejection.');
