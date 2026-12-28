@@ -26,3 +26,8 @@ Describe the feed format and a redacted sample row when reporting an issue. Neve
 
 ## License
 MIT. Evergreen Toolkit is an independent brand; Google Merchant Center and Fourthwall are respective third-party services.
+
+
+## Try the tool or support development
+- [Launch the free web app](https://masteroversoul.github.io/merchant-feed-doctor/). No registration required.
+- [Get the free quick-start guide and example catalog on Gumroad](https://evergreentoolkit.gumroad.com/l/kmutzk?utm_source=github&utm_medium=organic&utm_campaign=merchant_feed_doctor). Optional contributions support future development.
