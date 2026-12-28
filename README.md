@@ -31,3 +31,5 @@ MIT. Evergreen Toolkit is an independent brand; Google Merchant Center and Fourt
 ## Try the tool or support development
 - [Launch the free web app](https://masteroversoul.github.io/merchant-feed-doctor/). No registration required.
 - [Get the free quick-start guide and example catalog on Gumroad](https://evergreentoolkit.gumroad.com/l/kmutzk?utm_source=github&utm_medium=organic&utm_campaign=merchant_feed_doctor). Optional contributions support future development.
+
+<img width="1280" height="720" alt="clipboard" src="https://github.com/user-attachments/assets/59fac56b-4914-4011-84ce-34ec4d1e7615" />
